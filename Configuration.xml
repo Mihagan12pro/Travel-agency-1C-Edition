@@ -284,8 +284,6 @@
 			<Enum>Кровать</Enum>
 			<DataProcessor>ЗагрузкаКурсовВалютЦБР</DataProcessor>
 			<InformationRegister>КурсыВалют</InformationRegister>
-			<BusinessProcess>ОформлениеПоездки</BusinessProcess>
-			<Task>ЗаданиеИсполнителя</Task>
 		</ChildObjects>
 	</Configuration>
 </MetaDataObject>
